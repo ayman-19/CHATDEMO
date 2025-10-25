@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CHATDEMO": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
