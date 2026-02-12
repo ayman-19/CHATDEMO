@@ -1,4 +1,4 @@
-﻿using Altromeda.Afiti.BLL.Grpc.Chats;
+﻿using Altromeda.Styli.Application.Protos;
 using Grpc.Core;
 using Grpc.Net.Client;
 
@@ -10,13 +10,13 @@ namespace CHATDEMO
         {
             Console.Title = "gRPC Chat Client";
 
-            var recipientId = 133;
+            var recipientId = 16;
 
             Console.Write("Enter JWT token (or leave empty): ");
             var token =
-                "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySWQiOiI5OCIsIk5hbWUiOiJLYXJpbSBpcyBhIHB0aWVudCIsIlBob3RvVXJsIjoiaHR0cHM6Ly9yamR6dG15bGllb21mbnp3emlyaS5zdXBhYmFzZS5jby9zdG9yYWdlL3YxL29iamVjdC9wdWJsaWMvYWZpdGkvOTgvcGhvdG8vLmpwZy9hNWE3YzViNi0xNDQ5LTQzZjQtODZhOC1lMzEzOTY4NDA5OTAuanBnIiwiUGhvbmUiOiIrOTY0NzgzMDAwMDAwMCIsInJvbGUiOiJQYXRpZW50IiwiUHJvZmlsZUlkIjoiNDYiLCJleHAiOjE3NjM5MjY4ODYsImlzcyI6IkFmaXRpIEFkbWlucyIsImF1ZCI6IkFmaXRpIFVzZXJzIn0.1EhYP-cs2WPryKJZdwuSYo9Uu8TyIq3JSyBwkUm95_w";
+                "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjExIiwiTmFtZSI6IkFMQVJBTSIsInJvbGUiOiJDdXN0b21lciIsIlByb2ZpbGVJZCI6IjgiLCJleHAiOjE3NzMyNTMzNTcsImlzcyI6IlN0eWxpIEFkbWlucyIsImF1ZCI6IlN0eWxpIFVzZXJzIn0.QSJVRInwpe6QUyEK9nA4WgzsUzltaecoLjHIEOug6b4";
 
-            var channel = GrpcChannel.ForAddress("https://afiti.runasp.net");
+            var channel = GrpcChannel.ForAddress("https://styli.runasp.net");
 
             var client = new GrpcChatService.GrpcChatServiceClient(channel);
 
